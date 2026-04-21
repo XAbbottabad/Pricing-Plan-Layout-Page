@@ -1,0 +1,1 @@
+This is my Third project as a github projects. This project is originally work for the freeCodeCamp "Flex Box Pircing Layout Page". And I just first write this project in VS Code and then copy it into the freeCodeCamp "Lab" project. 
